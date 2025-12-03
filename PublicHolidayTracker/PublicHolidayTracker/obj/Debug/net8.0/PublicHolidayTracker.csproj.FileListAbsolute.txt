@@ -1,0 +1,14 @@
+C:\Users\isoke\OneDrive\Desktop\Görsel Programlama Ahmet Emre Yıldız\PublicHolidayTracker\PublicHolidayTracker\bin\Debug\net8.0\PublicHolidayTracker.exe
+C:\Users\isoke\OneDrive\Desktop\Görsel Programlama Ahmet Emre Yıldız\PublicHolidayTracker\PublicHolidayTracker\bin\Debug\net8.0\PublicHolidayTracker.deps.json
+C:\Users\isoke\OneDrive\Desktop\Görsel Programlama Ahmet Emre Yıldız\PublicHolidayTracker\PublicHolidayTracker\bin\Debug\net8.0\PublicHolidayTracker.runtimeconfig.json
+C:\Users\isoke\OneDrive\Desktop\Görsel Programlama Ahmet Emre Yıldız\PublicHolidayTracker\PublicHolidayTracker\bin\Debug\net8.0\PublicHolidayTracker.dll
+C:\Users\isoke\OneDrive\Desktop\Görsel Programlama Ahmet Emre Yıldız\PublicHolidayTracker\PublicHolidayTracker\bin\Debug\net8.0\PublicHolidayTracker.pdb
+C:\Users\isoke\OneDrive\Desktop\Görsel Programlama Ahmet Emre Yıldız\PublicHolidayTracker\PublicHolidayTracker\obj\Debug\net8.0\PublicHolidayTracker.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\isoke\OneDrive\Desktop\Görsel Programlama Ahmet Emre Yıldız\PublicHolidayTracker\PublicHolidayTracker\obj\Debug\net8.0\PublicHolidayTracker.AssemblyInfoInputs.cache
+C:\Users\isoke\OneDrive\Desktop\Görsel Programlama Ahmet Emre Yıldız\PublicHolidayTracker\PublicHolidayTracker\obj\Debug\net8.0\PublicHolidayTracker.AssemblyInfo.cs
+C:\Users\isoke\OneDrive\Desktop\Görsel Programlama Ahmet Emre Yıldız\PublicHolidayTracker\PublicHolidayTracker\obj\Debug\net8.0\PublicHolidayTracker.csproj.CoreCompileInputs.cache
+C:\Users\isoke\OneDrive\Desktop\Görsel Programlama Ahmet Emre Yıldız\PublicHolidayTracker\PublicHolidayTracker\obj\Debug\net8.0\PublicHolidayTracker.dll
+C:\Users\isoke\OneDrive\Desktop\Görsel Programlama Ahmet Emre Yıldız\PublicHolidayTracker\PublicHolidayTracker\obj\Debug\net8.0\refint\PublicHolidayTracker.dll
+C:\Users\isoke\OneDrive\Desktop\Görsel Programlama Ahmet Emre Yıldız\PublicHolidayTracker\PublicHolidayTracker\obj\Debug\net8.0\PublicHolidayTracker.pdb
+C:\Users\isoke\OneDrive\Desktop\Görsel Programlama Ahmet Emre Yıldız\PublicHolidayTracker\PublicHolidayTracker\obj\Debug\net8.0\PublicHolidayTracker.genruntimeconfig.cache
+C:\Users\isoke\OneDrive\Desktop\Görsel Programlama Ahmet Emre Yıldız\PublicHolidayTracker\PublicHolidayTracker\obj\Debug\net8.0\ref\PublicHolidayTracker.dll
